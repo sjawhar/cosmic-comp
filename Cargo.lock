@@ -837,7 +837,7 @@ dependencies = [
 [[package]]
 name = "cosmic-settings-config"
 version = "1.11.0"
-source = "git+https://github.com/pop-os/cosmic-settings-daemon#2df041e6e90757782a7884729ae3723e86cee122"
+source = "git+https://github.com/sjawhar/cosmic-settings-daemon?branch=sami#e6a49ef3e8482080a2f71a133a273229494a591c"
 dependencies = [
  "cosmic-config",
  "ron",
